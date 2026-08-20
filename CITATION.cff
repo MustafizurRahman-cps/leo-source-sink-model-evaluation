@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the associated article and this software release."
+title: "Reproducibility package for: Out-of-sample evaluation of a reduced-order LEO source-sink model: Catalog reconstruction, baseline comparison, and failure diagnosis"
+type: software
+version: 1.0.0
+date-released: 2026-08-20
+authors:
+  - given-names: Mustafizur
+    family-names: Rahman
+    email: mrahman28@miners.utep.edu
+    orcid: "https://orcid.org/0000-0001-9519-1767"
+  - given-names: "Tzu-Liang (Bill)"
+    family-names: Tseng
+    email: btseng@utep.edu
+    orcid: "https://orcid.org/0000-0002-3903-529X"
+keywords:
+  - low Earth orbit
+  - orbital debris
+  - source-sink model
+  - out-of-sample evaluation
+  - practical identifiability
+  - reproducibility
+license: MIT

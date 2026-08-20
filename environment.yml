@@ -1,0 +1,10 @@
+name: leo-source-sink-reproduction
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - numpy=2.3.5
+  - scipy=1.18.0
+  - matplotlib=3.11.1
+  - pyyaml=6.0.3
+  - pytest=9.1.1

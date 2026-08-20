@@ -1,0 +1,2 @@
+﻿"pooled_z","pooled_q","pooled_lambda_per_year","objective","contour_objective","lower_contour_q","upper_contour_q","multistart_count","agreeing_start_count","jacobian_rank","jacobian_expected_rank","jacobian_maximum_absolute_difference","repeat_run_q_difference","maximum_shell_wise_balance_residual","aggregate_balance_residual"
+"-3.7573234002253804","0.02281353696374245","0.02307779250226204","0.0023418107192106135","0.002458901255171144","0.0122866491769","0.0322151884281","25","25","1","1","7.978555099583118e-12","0.0","5.684341886080802e-14","4.547473508864641e-13"

@@ -1,0 +1,88 @@
+configuration_version: "1.0"
+model_id: "pooled_exit_model"
+shell_specific_diagnostic_id: "shell_specific_diagnostic"
+state:
+  symbol: "I_k"
+  object_types: ["PAY", "R/B"]
+  meaning: "Intact cataloged payload and rocket-body records assigned to shell k"
+  unit: "count"
+  timing: "end_of_year"
+domain:
+  lower_km: 200.0
+  upper_km: 2000.0
+  interval_convention: "[lower, upper)"
+shell_grid:
+  name: "coarse_200_km"
+  width_km: 200.0
+  shells:
+    - {shell_id: "coarse_200_400", lower_km: 200.0, upper_km: 400.0}
+    - {shell_id: "coarse_400_600", lower_km: 400.0, upper_km: 600.0}
+    - {shell_id: "coarse_600_800", lower_km: 600.0, upper_km: 800.0}
+    - {shell_id: "coarse_800_1000", lower_km: 800.0, upper_km: 1000.0}
+    - {shell_id: "coarse_1000_1200", lower_km: 1000.0, upper_km: 1200.0}
+    - {shell_id: "coarse_1200_1400", lower_km: 1200.0, upper_km: 1400.0}
+    - {shell_id: "coarse_1400_1600", lower_km: 1400.0, upper_km: 1600.0}
+    - {shell_id: "coarse_1600_1800", lower_km: 1600.0, upper_km: 1800.0}
+    - {shell_id: "coarse_1800_2000", lower_km: 1800.0, upper_km: 2000.0}
+annual_transition:
+  time_step_years: 1.0
+  exposure_weight: 0.5
+  equation: "I_k(t+1) = I_k(t) + A_k(t+1) - q_k * (I_k(t) + 0.5 * A_k(t+1))"
+  q_interpretation: "effective annual catalog-record exit fraction"
+calibration:
+  initialization_year: 1999
+  objective_id: "shell_balanced_scaled_one_step_least_squares"
+  shell_scale_floor_count: 10.0
+  shell_scale_definition: "max(mean observed closing count over 2000-2014, 10)"
+  residual_definition: "(predicted_closing_count - observed_closing_count) / shell_scale"
+  optimizer_weight: "1 / sqrt(number_of_shells * number_of_calibration_years)"
+  use_recorded_exits_as_target: false
+  recursive_objective: false
+  empirical_initialization:
+    minimum_exposure_count: 1.0e-12
+    minimum_valid_shell_years: 3
+    shell_summary: "median"
+    pooled_summary: "median_of_all_strictly_interior_valid_shell_years"
+  multistart:
+    seed: 20260724
+    empirical_starts: 1
+    latin_hypercube_starts: 24
+    z_lower: -13.815509557963773
+    z_upper: 6.906754778648554
+  optimizer:
+    method: "trf"
+    ftol: 1.0e-12
+    xtol: 1.0e-12
+    gtol: 1.0e-12
+    maximum_function_evaluations: 2000
+    optimality_acceptance: 1.0e-6
+  basin_agreement:
+    minimum_agreeing_starts: 3
+    relative_objective_tolerance: 1.0e-8
+    maximum_q_difference: 1.0e-6
+  jacobian:
+    finite_difference_step: 1.0e-6
+    maximum_absolute_difference: 1.0e-8
+    maximum_relative_difference: 1.0e-6
+    rank_relative_tolerance: 1.0e-10
+  shell_specific_profile:
+    grid_points: 41
+    objective_increase_fraction: 0.05
+    minimum_objective_increase: 1.0e-10
+    maximum_function_evaluations: 2000
+  pooled_profile:
+    grid_points: 401
+    objective_increase_fraction: 0.05
+    minimum_objective_increase: 1.0e-10
+    flat_objective_increase_fraction: 0.01
+    maximum_flat_range_fraction: 0.25
+    sensitivity_cases:
+      lower_contour: 0.0122866491769
+      upper_contour: 0.0322151884281
+    case_selection: "stored inner profile-grid points adjacent to the 5% objective contour"
+numerical_tolerances:
+  ledger_absolute_count: 1.0e-9
+  exact_integer_accounting: 0.0
+  expected_scalar_absolute: 1.0e-12
+  expected_metric_absolute: 1.0e-10
+  expected_profile_absolute: 1.0e-10

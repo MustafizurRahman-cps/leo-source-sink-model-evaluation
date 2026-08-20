@@ -1,0 +1,10 @@
+shell_id,parameter_index,best_z,best_q,best_objective,contour_objective,lower_side_closed,upper_side_closed,all_profile_optimizations_successful,boundary_contact,boundary_only_behavior,profile_passed,interpretation
+coarse_200_400,0,-1.8326868335223183,0.13791850585563747,0.00019254968918074565,0.00020217717363978294,True,True,True,False,False,True,practical-identifiability objective contour; not a confidence interval
+coarse_400_600,1,-3.496051698500889,0.029424780887093077,0.00019254968918074565,0.00020217717363978294,True,True,True,False,False,True,practical-identifiability objective contour; not a confidence interval
+coarse_600_800,2,-6.117680104655755,0.0021987170618011248,0.00019254968918074565,0.00020217717363978294,False,True,True,False,True,False,practical-identifiability objective contour; not a confidence interval
+coarse_800_1000,3,-6.257901770667805,0.0019115990291484768,0.00019254968918074565,0.00020217717363978294,False,True,True,False,True,False,practical-identifiability objective contour; not a confidence interval
+coarse_1000_1200,4,-5.75115184202169,0.003169042091294005,0.00019254968918074565,0.00020217717363978294,False,True,True,False,True,False,practical-identifiability objective contour; not a confidence interval
+coarse_1200_1400,5,-6.057656716662351,0.0023344152187491575,0.00019254968918074565,0.00020217717363978294,False,True,True,False,True,False,practical-identifiability objective contour; not a confidence interval
+coarse_1400_1600,6,-8.546971796228968,0.0001940944019105784,0.00019254968918074565,0.00020217717363978294,False,True,True,False,True,False,practical-identifiability objective contour; not a confidence interval
+coarse_1600_1800,7,-6.53589489632287,0.0014483297603086237,0.00019254968918074565,0.00020217717363978294,False,True,True,False,True,False,practical-identifiability objective contour; not a confidence interval
+coarse_1800_2000,8,-13.815509557963772,1.0000000000000025e-06,0.00019254968918074565,0.00020217717363978294,False,True,True,True,True,False,practical-identifiability objective contour; not a confidence interval

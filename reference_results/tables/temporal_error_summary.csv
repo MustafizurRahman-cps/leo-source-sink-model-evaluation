@@ -1,0 +1,12 @@
+period,event_year,model_aggregate_residual_count,model_shell_nmae,model_underprediction_shells,model_overprediction_shells,source_only_aggregate_residual_count,source_only_shell_nmae,realized_insertions_count,recursive_model_aggregate_residual_count,temporal_classification,transition_flag
+holdout,2015,-45.155442,0.02769516,7,2,23,0.01445828,109,-45.155442,"Negative aggregate model bias; source-only better; first recursive step",No
+holdout,2016,-33.900680,0.03424226,7,2,36,0.02210976,90,-78.025960,"Negative aggregate model bias; one-step error does not worsen monotonically; recursive deficit accumulates",No
+holdout,2017,-40.988120,0.02569422,8,1,31,0.01792684,165,-117.234030,"Negative aggregate model bias; source-only better; recursive deficit accumulates",No
+holdout,2018,-57.547028,0.02300968,8,1,18,0.01075283,209,-172.106540,"Largest negative holdout aggregate bias despite lowest holdout shell NMAE; recursive deficit accumulates",No
+holdout,2019,-30.653464,0.03814871,7,2,49,0.02981460,187,-198.833642,"Negative aggregate model bias; largest holdout shell NMAE; no fitted or descriptive breakpoint",No
+stress,2020,-50.889151,0.03395931,8,1,37,0.02633231,633,-50.889151,"Negative aggregate model bias; shell-balanced degradation remains near holdout range",No
+stress,2021,-59.067720,0.04270598,8,1,49,0.03111858,1210,-108.795910,"Negative aggregate model bias; mild shell-balanced degradation",No
+stress,2022,-47.607420,0.10719756,7,2,95,0.07107944,1916,-153.921310,"Shell-balanced error rises sharply while aggregate bias remains negative",Approximate descriptive onset
+stress,2023,-52.709760,0.16057861,8,1,138,0.09254678,2491,-203.119590,"Shell-balanced degradation continues; opposing shell errors partly cancel in aggregate",Acceleration
+stress,2024,52.522547,0.27816841,8,1,299,0.19884434,2674,-145.963160,"Aggregate sign reverses because large positive 200-400 km error offsets widespread underprediction; maximum shell-balanced NMAE",Acceleration
+stress,2025,-147.294448,0.24211801,7,2,174,0.12353940,4483,-289.927676,"Sharp aggregate underprediction and continued high shell-balanced error; recursive deficit reaches largest magnitude",Continued degradation

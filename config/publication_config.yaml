@@ -1,0 +1,21 @@
+configuration_version: "1.0"
+publication_title: "Out-of-sample evaluation of a reduced-order LEO source-sink model: Catalog reconstruction, baseline comparison, and failure diagnosis"
+target_journal: "Advances in Space Research"
+package_version: "1.0.0"
+deterministic_seed: 20260724
+figure_format: "pdf"
+main_figure_count: 9
+supplementary_figure_count: 6
+mechanism_classifications:
+  - {mechanism: "Pooled constant recorded-exit fraction", classification: "Supported"}
+  - {mechanism: "Shell-dependent recorded-exit behavior", classification: "Supported"}
+  - {mechanism: "Sparse upper-shell sink signal", classification: "Supported"}
+  - {mechanism: "Stress-era launch concentration and error cancellation", classification: "Supported"}
+  - {mechanism: "Recursive accumulation of one-step bias", classification: "Supported"}
+  - {mechanism: "Orbital migration across shells", classification: "Weakly supported"}
+  - {mechanism: "Static historical shell assignment", classification: "Weakly supported"}
+  - {mechanism: "Catalog-record behavior", classification: "Weakly supported"}
+  - {mechanism: "Time-varying removal", classification: "Weakly supported"}
+  - {mechanism: "Changing operational practices", classification: "Not supported"}
+  - {mechanism: "Fragmentation or collision dynamics", classification: "Not supported"}
+  - {mechanism: "Transition accounting error", classification: "Contradicted"}

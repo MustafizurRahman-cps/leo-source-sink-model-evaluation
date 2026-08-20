@@ -1,0 +1,36 @@
+configuration_version: "1.0"
+initialization:
+  end_of_year: 1999
+calibration:
+  start_year: 2000
+  end_year: 2014
+  role: "parameter estimation only"
+untouched_holdout:
+  start_year: 2015
+  end_year: 2019
+  role: "primary out-of-sample evaluation"
+structural_stress:
+  start_year: 2020
+  end_year: 2025
+  role: "post-2020 structural-stress evaluation"
+prediction_modes:
+  one_step: "observed previous end-of-year state"
+  recursive: "previous model prediction after period initialization"
+baselines:
+  source_only: "opening state plus realized insertions"
+  persistence: "opening state with zero net change"
+metrics:
+  primary:
+    - "shell_balanced_normalized_mae"
+    - "exact_total_rmse_count"
+  diagnostic:
+    - "total_series_bias_count"
+  additional:
+    - "mae_count"
+    - "rmse_count"
+    - "median_absolute_error_count"
+    - "shell_balanced_normalized_rmse"
+    - "count_weighted_mae_count"
+    - "count_weighted_rmse_count"
+    - "smape_percent"
+    - "mape_percent_defined_only"

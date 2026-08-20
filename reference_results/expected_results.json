@@ -1,0 +1,165 @@
+{
+    "package_version":  "1.0.0",
+    "input_validation":  {
+                             "files_hash_verified":  6,
+                             "accounting_checks":  612,
+                             "accounting_maximum_absolute_difference_count":  0
+                         },
+    "shell_specific_diagnostic":  {
+                                      "best_objective":  0.00019254968918074565,
+                                      "best_q_by_shell":  [
+                                                              0.13791850585563747,
+                                                              0.029424780887093077,
+                                                              0.0021987170618011248,
+                                                              0.0019115990291484768,
+                                                              0.0031690420912940049,
+                                                              0.0023344152187491575,
+                                                              0.0001940944019105784,
+                                                              0.0014483297603086237,
+                                                              1.0000000000000025E-06
+                                                          ],
+                                      "profile_passed_by_shell":  [
+                                                                      true,
+                                                                      true,
+                                                                      false,
+                                                                      false,
+                                                                      false,
+                                                                      false,
+                                                                      false,
+                                                                      false,
+                                                                      false
+                                                                  ],
+                                      "profiles_passing":  2
+                                  },
+    "pooled_calibration":  {
+                               "pooled_z":  -3.7573234002253808,
+                               "pooled_q":  0.022813536963742449,
+                               "pooled_lambda_per_year":  0.023077792502262041,
+                               "objective":  0.0023418107192106135,
+                               "contour_q_lower":  0.0122866491769,
+                               "contour_q_upper":  0.0322151884281,
+                               "multistart_count":  25,
+                               "agreeing_start_count":  25,
+                               "jacobian_rank":  1,
+                               "jacobian_expected_rank":  1,
+                               "jacobian_maximum_absolute_difference":  7.9785550995831178E-12,
+                               "stock_flow_maximum_shell_residual_count":  5.6843418860808015E-14,
+                               "stock_flow_aggregate_residual_count":  4.5474735088646412E-13,
+                               "repeat_run_q_difference":  0
+                           },
+    "holdout":  {
+                    "one_step__pooled_exit_model":  {
+                                                        "shell_balanced_normalized_mae":  0.029758005960114724,
+                                                        "exact_total_rmse_count":  42.707354734211386,
+                                                        "total_series_bias_count":  -41.648945357903273,
+                                                        "underprediction_count":  37,
+                                                        "overprediction_count":  8
+                                                    },
+                    "recursive__pooled_exit_model":  {
+                                                         "shell_balanced_normalized_mae":  0.083829554202758574,
+                                                         "exact_total_rmse_count":  134.92691335998242,
+                                                         "total_series_bias_count":  -122.27112282229317,
+                                                         "underprediction_count":  35,
+                                                         "overprediction_count":  10
+                                                     },
+                    "one_step__persistence":  {
+                                                  "shell_balanced_normalized_mae":  0.059541218376354434,
+                                                  "exact_total_rmse_count":  129.4550114904788,
+                                                  "total_series_bias_count":  -120.6,
+                                                  "underprediction_count":  32,
+                                                  "overprediction_count":  2
+                                              },
+                    "one_step__source_only":  {
+                                                  "shell_balanced_normalized_mae":  0.019012461511604534,
+                                                  "exact_total_rmse_count":  33.199397584896026,
+                                                  "total_series_bias_count":  31.4,
+                                                  "underprediction_count":  0,
+                                                  "overprediction_count":  19
+                                              },
+                    "recursive__persistence":  {
+                                                   "shell_balanced_normalized_mae":  0.14681741268885051,
+                                                   "exact_total_rmse_count":  369.29825344834762,
+                                                   "total_series_bias_count":  -313.6,
+                                                   "underprediction_count":  35,
+                                                   "overprediction_count":  0
+                                               },
+                    "recursive__source_only":  {
+                                                   "shell_balanced_normalized_mae":  0.053166242984153525,
+                                                   "exact_total_rmse_count":  98.410365307725584,
+                                                   "total_series_bias_count":  87.4,
+                                                   "underprediction_count":  0,
+                                                   "overprediction_count":  25
+                                               }
+                },
+    "structural_stress":  {
+                              "one_step__pooled_exit_model":  {
+                                                                  "shell_balanced_normalized_mae":  0.14412131193447153,
+                                                                  "exact_total_rmse_count":  77.004068609806751,
+                                                                  "total_series_bias_count":  -50.840993123994231,
+                                                                  "underprediction_count":  46,
+                                                                  "overprediction_count":  8
+                                                              },
+                              "recursive__pooled_exit_model":  {
+                                                                   "shell_balanced_normalized_mae":  0.33597387624578667,
+                                                                   "exact_total_rmse_count":  175.47027126309723,
+                                                                   "total_series_bias_count":  -158.76946768710138,
+                                                                   "underprediction_count":  46,
+                                                                   "overprediction_count":  8
+                                                               },
+                              "one_step__persistence":  {
+                                                            "shell_balanced_normalized_mae":  1.3172896376460865,
+                                                            "exact_total_rmse_count":  2407.0692068710168,
+                                                            "total_series_bias_count":  -2102.5,
+                                                            "underprediction_count":  41,
+                                                            "overprediction_count":  0
+                                                        },
+                              "one_step__source_only":  {
+                                                            "shell_balanced_normalized_mae":  0.090576806915326477,
+                                                            "exact_total_rmse_count":  158.91087648951745,
+                                                            "total_series_bias_count":  132,
+                                                            "underprediction_count":  0,
+                                                            "overprediction_count":  30
+                                                        },
+                              "recursive__persistence":  {
+                                                             "shell_balanced_normalized_mae":  3.5481095511997749,
+                                                             "exact_total_rmse_count":  6825.7963027522774,
+                                                             "total_series_bias_count":  -5463.833333333333,
+                                                             "underprediction_count":  47,
+                                                             "overprediction_count":  0
+                                                         },
+                              "recursive__source_only":  {
+                                                             "shell_balanced_normalized_mae":  0.23279548304832862,
+                                                             "exact_total_rmse_count":  438.26837287975349,
+                                                             "total_series_bias_count":  338.83333333333331,
+                                                             "underprediction_count":  0,
+                                                             "overprediction_count":  48
+                                                         }
+                          },
+    "failure_diagnostics":  {
+                                "holdout_zero_recorded_exit_shell_years":  26,
+                                "structural_stress_zero_recorded_exit_shell_years":  24,
+                                "holdout_pooled_underprediction_shell_years":  37,
+                                "structural_stress_pooled_underprediction_shell_years":  46
+                            },
+    "figure_properties":  {
+                               "snapshot_record_totals":  {
+                                                               "PAY":  22618,
+                                                               "R/B":  5204,
+                                                               "DEB":  32986,
+                                                               "UNK":  163
+                                                           },
+                               "snapshot_histogram_bins":  40,
+                               "global_history_years":  69,
+                               "pooled_profile_rows":  402,
+                               "shell_specific_profile_rows":  378,
+                               "holdout_residual_shell_years":  45,
+                               "structural_stress_residual_shell_years":  54,
+                               "mechanism_classifications":  12,
+                               "q_sensitivity_cases":  3
+                           },
+    "artifacts":  {
+                      "main_figures":  9,
+                      "supplementary_figures":  6,
+                      "publication_table_groups":  7
+                  }
+}
